@@ -17,7 +17,7 @@ tags:
   - Dr. Elina Niño
   - UC Davis
 author: Erik Olsen
-draft: true
+draft: false
 ---
 
 When we think about California’s agricultural economy, which is a core part of the state’s economy as a whole, we probably don’t think about how much of it depends on a single creature. I’m not talking about cows, although beef and dairy are important. I’m not talking about chickens, either, or the turkeys raised up and down the Central Valley.
