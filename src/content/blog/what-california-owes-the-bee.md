@@ -24,8 +24,6 @@ When we think about California’s agricultural economy, which is a core part of
 
 I’m talking about bees.
 
-This Substack is reader-supported. To receive new posts and support my work, consider becoming a free or paid subscriber.
-
 My colleague Tod Mesirow and I spent a day in September at the Harry H. Laidlaw Jr. Honey Bee Research Facility at UC Davis. The university ranks first in the country and second in the world for agriculture, and it’s where a lot of the research behind California farming gets done, particularly for the Central Valley. The valley has less than 1 percent of the country’s farmland but grows about a quarter of the nation’s food, including [40 percent](https://www.usgs.gov/centers/california-water-science-center/central-valley-regional-overview) of its fruits, vegetables, and nuts.
 
 Little of this would be possible without bees.
