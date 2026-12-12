@@ -15,7 +15,7 @@ tags:
   - flooding
   - LA River
 author: Erik Olsen
-draft: true
+draft: false
 ---
 
 Huge rains are hitting Southern California again. Today is expected to bring a major storm. But we’ve seen devastating rain before. One storm triggered deadly landslides and became one of the deadliest floods in Los Angeles history. Few people remember it now.
