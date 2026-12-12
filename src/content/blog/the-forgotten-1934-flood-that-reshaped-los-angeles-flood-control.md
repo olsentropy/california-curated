@@ -3,8 +3,8 @@ title: The Forgotten 1934 Flood That Reshaped Los Angeles Flood Control
 description: As another powerful storm hits Southern California, a look back at the 1934 deluge that struck La Crescenta, Montrose, and other foothill communities with devastating force and helped change LA.
 pubDate: 2026-12-11
 updatedDate: ''
-heroImage: ''
-heroCaption: ''
+heroImage: /wp-content/uploads/media/flood.webp
+heroCaption: A house in the La Crescenta-Montrose area was swept off its foundation and carried several hundred feet by the New Year’s Eve floodwaters. (LA Times)
 categories:
   - climate-change
   - history-of-science
