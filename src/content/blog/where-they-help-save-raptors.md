@@ -3,7 +3,7 @@ title: Where They Help Save Raptors
 description: A visit to the California Raptor Center. Hawks, owls and eagles hit by cars end up here. About half of them fly away again.
 pubDate: 2026-12-16
 updatedDate: ''
-heroImage: /wp-content/uploads/media/hawk on lady arm.jpg
+heroImage: /wp-content/uploads/media/hawk on lady arm copy.jpg
 heroCaption: 'A dark-morph Swainson’s hawk looks straight into the camera from a handler’s glove at the California Raptor Center at UC Davis. (Photo: Erik Olsen)'
 categories:
   - animals
