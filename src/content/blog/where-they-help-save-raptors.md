@@ -29,7 +29,7 @@ My colleague Tod Mesirow and I went to the center hoping to learn more about one
 
 The California Raptor Center is part of the [UC Davis Weill School of Veterinary Medicine](https://www.vetmed.ucdavis.edu/) and is a place where injured birds of prey get help from the university’s veterinary expertise. And I’m talking serious expertise: the vet school [has been ranked](https://www.ucdavis.edu/news/campus-shines-graduate-professional-program-rankings) No. 1 in the country for ten years running. It’s also a teaching facility, giving vet students a chance to train by caring for birds as they study.
 
-[![](https://substackcdn.com/image/fetch/$s_!wkQ7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c3d44ea-de1e-4d6b-ba93-c77679410553_2160x2088.jpeg)](https://substackcdn.com/image/fetch/$s_!wkQ7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c3d44ea-de1e-4d6b-ba93-c77679410553_2160x2088.jpeg)
+![](/wp-content/uploads/media/raptor%20sign.jpg)
 
 _A roadside sign on Equine Lane points the way to UC Davis’s California Raptor Center, where visitors can meet some of the birds that stay in the center’s care. (Photo: Erik Olsen)_
 
@@ -37,7 +37,7 @@ _A roadside sign on Equine Lane points the way to UC Davis’s California Raptor
 
 The center receives between 150 and 250 birds each year. Some are delivered by wildlife agencies. Others arrive because they’d been hit by a car.
 
-[![](https://substackcdn.com/image/fetch/$s_!vRF3!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf72e5dd-c0bc-486a-9fab-28525568e1c3_2000x1357.jpeg)](https://substackcdn.com/image/fetch/$s_!vRF3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf72e5dd-c0bc-486a-9fab-28525568e1c3_2000x1357.jpeg)
+![](/wp-content/uploads/media/julie%20cotton.jpg)
 
 Julie Cotton, co-manager of operations at the California Raptor Center, stands outside the bird enclosures. She started volunteering here during her first quarter of graduate school at UC Davis and joined the staff in 2017. (Photo: Erik Olsen)
 
@@ -45,7 +45,7 @@ Julie Cotton, co-manager of operations at the California Raptor Center, stands o
 
 Because the center belongs to the [School of Veterinary Medicine](https://www.vetmed.ucdavis.edu/), its patients get surgery and imaging that, as Julie put it, “they might not be able to receive elsewhere.”
 
-[![](https://substackcdn.com/image/fetch/$s_!8PFq!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ceb9fcc-92e8-4fa0-b735-78be4fc8ef8f_2000x1854.jpeg)](https://substackcdn.com/image/fetch/$s_!8PFq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ceb9fcc-92e8-4fa0-b735-78be4fc8ef8f_2000x1854.jpeg)
+![](/wp-content/uploads/media/elana%20white%20tailed%20kite.jpg)
 
 White-tailed kite. Elana peers through the mesh, showing the red-brown eyes of an adult white-tailed kite. She arrived at the center in 2014 after falling from her nest and stayed because she had already imprinted on people. (Photo: Erik Olsen)
 
@@ -57,17 +57,17 @@ Near the entrance, a regal bald eagle quietly glared down at us from its enclosu
 
 “He does that when I’m around,” she says.
 
-[![](https://substackcdn.com/image/fetch/$s_!b0oP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0274d590-3a6c-4b52-8b49-9b13ae33cf86_2000x1638.jpeg)](https://substackcdn.com/image/fetch/$s_!b0oP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0274d590-3a6c-4b52-8b49-9b13ae33cf86_2000x1638.jpeg)
+![](/wp-content/uploads/media/bald%20eagle.jpg)
 
-Bald eagle, looking straight ahead. Sul Wita fixes us with a stare from his perch near the entrance to UC Davis’s California Raptor Center. A gust of wind knocked him out of his nest as an eaglet, breaking bones in both wings. He now lives at the center as an educational ambassador. (Photo: Erik Olsen)
+_Bald eagle Sul Wita fixes us with a stare from his perch near the entrance to UC Davis’s California Raptor Center. A gust of wind knocked him out of his nest as an eaglet, breaking bones in both wings. He now lives at the center as an educational ambassador. (Photo: Erik Olsen)_
 
 The center performs a variety of treatments on the birds, some of them old school. When a bird comes in with broken feathers, a vet can splice in a donor feather (there’s a whole basket of them inside one of the buildings), which is a centuries-old falconry trick called imping. Falconers used pine pitch to affix the feathers, but the center uses carbon rods and epoxy. There is a peregrine falcon onsite named Phoenix who molts every year and gives up her feathers for the cause. Without imping, a bird might sit in a cage for a year waiting for new feathers to grow in.
 
 The goal is to get the birds they treat ready enough to head back out into the world, but some of them, like most of the birds named above, are permanent residents. Julie calls them ambassadors because they tend to be the most tame, public-facing raptors at the center.
 
-[![](https://substackcdn.com/image/fetch/$s_!r-DI!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0784cf72-a82e-4089-be49-1336ecf0a179_5046x3840.jpeg)](https://substackcdn.com/image/fetch/$s_!r-DI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0784cf72-a82e-4089-be49-1336ecf0a179_5046x3840.jpeg)
+[![](/wp-content/uploads/media/kestrel.jpg)](https://substackcdn.com/image/fetch/$s_!r-DI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0784cf72-a82e-4089-be49-1336ecf0a179_5046x3840.jpeg)
 
-American kestrel. An American kestrel tilts its head from a slender perch. Roughly the size of a mourning dove, it’s the smallest falcon in North America. (Photo: Erik Olsen)
+_American kestrel. An American kestrel tilts its head from a slender perch. Roughly the size of a mourning dove, it’s the smallest falcon in North America. (Photo: Erik Olsen)_
 
 Barn owls are the most common patients by far. The center took in more than a hundred of them in 2024. “This area is just barn owl heaven,” Julie told us.
 
@@ -75,9 +75,9 @@ The center’s patient records also tell you what’s changing out there. Burrow
 
 There’s good news, too. Peregrines now nest on buildings in Sacramento and San Francisco, and bald eagles are back along Sacramento’s rivers, where they had vanished. Much of that has to do with the 1972 ban on DDT — the pesticide made famous by Rachel Carson’s Silent Spring — which thinned birds' eggshells so badly that the chicks died before they could hatch. Bans on lead shot have helped too. Eagles and other raptors often eat carcasses left by hunters and swallow the lead pellets with them.
 
-[![](https://substackcdn.com/image/fetch/$s_!EJoD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85bbb67d-beb4-4e8b-86df-c6d013deee14_2000x2372.jpeg)](https://substackcdn.com/image/fetch/$s_!EJoD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85bbb67d-beb4-4e8b-86df-c6d013deee14_2000x2372.jpeg)
+[![](/wp-content/uploads/media/medical%20treatment%20bird.jpg)](https://substackcdn.com/image/fetch/$s_!EJoD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85bbb67d-beb4-4e8b-86df-c6d013deee14_2000x2372.jpeg)
 
-In the clinic. Julie Cotton and a member of the California Raptor Center team treat a White-tailed kite. The UC Davis center rehabilitates injured and orphaned raptors for release when possible. (Photo: Erik Olsen)
+_In the clinic. Julie Cotton and a member of the California Raptor Center team treat a White-tailed kite. The UC Davis center rehabilitates injured and orphaned raptors for release when possible. (Photo: Erik Olsen)_
 
 By most measures, the center’s efforts have been successful. Since the center opened in 1972, about half the birds brought in have been released, a couple thousand in all. Some of them could live another 20 or 30 years. Having more raptors out there is good for the environment. They keep rodent populations in check, eat insects like grasshoppers, and, in the case of vultures, clean up carcasses that could otherwise spread disease.
 
