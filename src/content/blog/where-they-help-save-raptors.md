@@ -18,7 +18,7 @@ tags:
   - Davis, CA
   - UC Davis
 author: Erik Olsen
-draft: true
+draft: false
 ---
 
 Lunchtime at the [California Raptor Center](https://crc.vetmed.ucdavis.edu/) is kinda gross. Unless you’re a turkey vulture, in which case a dish of five dead mice must be very nice. It’s also an opportunity to keep those feeding skills sharp.
