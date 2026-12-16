@@ -3,7 +3,7 @@ title: The Man Who Reads Shells With His Hands
 description: A conversation with Geerat Vermeij, the blind UC Davis biologist who changed how we think about evolution
 pubDate: 2026-11-25
 updatedDate: ''
-heroImage: /wp-content/uploads/media/vermeij shell standing.png
+heroImage: /wp-content/uploads/media/vermeij hands 2.png
 heroCaption: 'Vermeij examines a shell in his Davis home, tracing the defenses shaped by a long evolutionary contest between mollusks and their predators. (Photo: Erik Olsen)'
 categories:
   - people
@@ -55,9 +55,9 @@ Then, when I was nine, we moved to New Jersey. The environment in northwestern N
 
 That got me going in a scientific direction. Never any doubts about that. Science and natural history were there from the get-go.
 
-[![](/wp-content/uploads/media/vermeij%20hands%202.png)](https://substackcdn.com/image/fetch/$s_!Zhiw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb32db65a-50e5-4009-aba3-0328a477b39e_1518x1252.png)
+[![](/wp-content/uploads/media/vermeij%20shell%20standing.png)](https://substackcdn.com/image/fetch/$s_!Zhiw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb32db65a-50e5-4009-aba3-0328a477b39e_1518x1252.png)
 
-Geerat Vermeij holds a fossil shell damaged by a predator. Through touch, he reads a history in the shell that others might miss. (Photo: Erik Olsen)
+_Geerat Vermeij holds a fossil shell damaged by a predator. Through touch, he reads a history in the shell that others might miss. (Photo: Erik Olsen)_
 
 **Was there religion in your upbringing?**
 
