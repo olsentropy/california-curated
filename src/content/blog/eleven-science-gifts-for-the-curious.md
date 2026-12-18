@@ -3,7 +3,7 @@ title: Eleven Science Gifts for the Curious
 description: Some gifts let you see science in action. Others invite you to build, break, grow or explore something for yourself. These picks range from a moon that appears to float above a desk to a pocket microscope made for close-up discoveries in the California outdoors.
 pubDate: 2026-12-18
 updatedDate: ''
-heroImage: ''
+heroImage: /wp-content/uploads/media/gifts.png
 heroCaption: ''
 categories:
   - history-of-science
